@@ -1,17 +1,24 @@
 @charset 'UTF-8';
 
-@media screen and (min-width: 600px) {
-    div.relogio{
+@media screen and (min-width: 710px) {
+    div.container{
+        grid-template-columns: repeat(2, 1fr);
+        border: 1px solid black;
+        padding: 20px;
+        width: 1000px;
+    }
+
+    div.relogio, div.data{
         height: 300px;
-        width: 570px;
+        width: 100%;
+    }
+
+    div.data{
+        font-size: 2em;
     }
 
     div.relogio > div{
-        height: 180px;
-        width: 140px;
-    }
-
-    div.relogio > div > span.tempo{
-        font-size: 1em;
+        height: 80px;
+        width: 100px;
     }
 }
