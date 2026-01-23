@@ -1,1 +1,17 @@
 @charset 'UTF-8';
+
+@media screen and (min-width: 600px) {
+    div.relogio{
+        height: 300px;
+        width: 570px;
+    }
+
+    div.relogio > div{
+        height: 180px;
+        width: 140px;
+    }
+
+    div.relogio > div > span.tempo{
+        font-size: 1em;
+    }
+}
